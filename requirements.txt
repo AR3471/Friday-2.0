@@ -1,0 +1,11 @@
+faster-whisper
+SpeechRecognition
+pyaudio
+aiohttp
+piper-tts
+pydantic
+tomlkit
+tomli; python_version < '3.11'
+posthog
+nvidia-ml-py
+rich
